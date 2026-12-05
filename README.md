@@ -11,6 +11,22 @@ Aplicación de escritorio **portable** con interfaz gráfica moderna para **Wind
 
 ---
 
+## Descarga directa (llegar y usar)
+
+No necesitas instalar Python ni dependencias para usar la aplicación en Windows 11 (x64):
+
+1. Descarga **`RevisorEquipo.exe`** (y opcionalmente **`SHA256SUMS.txt`**) desde la última versión publicada en GitHub Releases:  
+   👉 **[Descargar última versión (Releases)](https://github.com/educhile1/revisorequipo/releases/latest)**
+2. Copia `RevisorEquipo.exe` a una carpeta local o directamente a una **unidad USB externa** para llevarlo contigo entre equipos.
+3. Haz doble clic en **`RevisorEquipo.exe`** (o **Ejecutar como administrador** para acceder también a `Security 1102`, `C:\Windows\Prefetch` y rutas de procesos `SYSTEM`).
+
+*(Opcional) Verifica la integridad del binario en PowerShell:*
+```powershell
+Get-FileHash .\RevisorEquipo.exe -Algorithm SHA256
+```
+
+---
+
 ## Características principales
 
 ### Interfaz y usabilidad
